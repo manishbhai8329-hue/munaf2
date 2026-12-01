@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1018">
+  <meta name="description" content="Munaf Trader shares stock market education and financial awareness in Telugu and English.">
+  <title>Munaf Trader | Stock Market Education</title>
+
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1719260136220590');
+  fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1719260136220590&ev=PageView&noscript=1"
+      alt="">
+  </noscript>
+  <!-- End Meta Pixel Code -->
+
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b1018;
+      --panel: #121b27;
+      --text: #f3f6f8;
+      --muted: #aab5c0;
+      --teal: #78e0c0;
+      --blue: #74b9e8;
+      --line: rgba(120, 224, 192, .19);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100svh;
+      color: var(--text);
+      background:
+        radial-gradient(ellipse at 12% 8%, rgba(45, 147, 126, .2), transparent 36%),
+        radial-gradient(ellipse at 95% 92%, rgba(54, 122, 167, .12), transparent 38%),
+        var(--bg);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    .page {
+      min-height: 100vh;
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      padding: max(18px, env(safe-area-inset-top)) 15px max(15px, env(safe-area-inset-bottom));
+    }
+
+    .wrap { width: min(100%, 455px); margin: auto; }
+
+    .topline {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      margin: 0 0 13px 3px;
+      color: var(--teal);
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+
+    .topline::before {
+      content: "";
+      width: 21px;
+      height: 1px;
+      background: var(--teal);
+    }
+
+    .card {
+      position: relative;
+      overflow: hidden;
+      padding: clamp(23px, 6vw, 32px);
+      border: 1px solid var(--line);
+      border-radius: 25px;
+      background: linear-gradient(145deg, rgba(24, 35, 48, .98), rgba(11, 18, 27, .99) 72%);
+      box-shadow: 0 26px 75px rgba(0, 0, 0, .52), inset 0 1px rgba(255, 255, 255, .04);
+    }
+
+    .card::after {
+      content: "";
+      position: absolute;
+      top: -100px;
+      right: -105px;
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      background: rgba(120, 224, 192, .08);
+      filter: blur(28px);
+      pointer-events: none;
+    }
+
+    .brand {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 23px;
+    }
+
+    /* Put munaf.jpg in the same folder as this HTML file. */
+    .logo {
+      position: relative;
+      width: 72px;
+      height: 72px;
+      flex: 0 0 72px;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      border: 1px solid rgba(120, 224, 192, .68);
+      border-radius: 50%;
+      background: linear-gradient(145deg, #16463d, #132432);
+      color: var(--teal);
+      font-size: 20px;
+      font-weight: 850;
+      box-shadow: 0 0 0 5px rgba(120, 224, 192, .045), 0 0 27px rgba(67, 191, 160, .17);
+    }
+
+    .logo img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .logo.fallback::after {
+      content: "MT";
+      color: var(--teal);
+      font-size: 20px;
+      font-weight: 850;
+    }
+
+    .eyebrow {
+      margin: 0 0 6px;
+      color: var(--teal);
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(28px, 7vw, 36px);
+      line-height: 1.06;
+      letter-spacing: -.045em;
+    }
+
+    .intro {
+      margin: 0 0 20px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.65;
+    }
+
+    .intro strong {
+      color: var(--text);
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .section-title {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      margin: 0 0 11px;
+      color: #e0ebef;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    .section-title::before {
+      content: "";
+      width: 3px;
+      height: 16px;
+      border-radius: 4px;
+      background: linear-gradient(var(--teal), var(--blue));
+    }
+
+    .topics {
+      display: grid;
+      gap: 8px;
+      margin: 0 0 21px;
+      padding: 0;
+      list-style: none;
+    }
+
+    .topics li {
+      min-height: 42px;
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      padding: 9px 11px;
+      border: 1px solid rgba(255, 255, 255, .065);
+      border-radius: 12px;
+      background: rgba(255, 255, 255, .025);
+      color: #dfe8ec;
+      font-size: 13px;
+      line-height: 1.45;
+    }
+
+    .topic-mark {
+      width: 24px;
+      height: 24px;
+      flex: 0 0 24px;
+      display: grid;
+      place-items: center;
+      border: 1px solid rgba(120, 224, 192, .3);
+      border-radius: 8px;
+      color: var(--teal);
+      font-size: 10px;
+      font-weight: 800;
+    }
+
+    .cta {
+      min-height: 56px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 14px;
+      border: 1px solid rgba(199, 255, 231, .58);
+      border-radius: 14px;
+      background: linear-gradient(105deg, #a2efd0, #70d2bd);
+      color: #092019;
+      font-size: 13px;
+      font-weight: 900;
+      line-height: 1.4;
+      text-align: center;
+      text-decoration: none;
+      box-shadow: 0 10px 28px rgba(72, 196, 165, .19);
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .cta:focus-visible,
+    summary:focus-visible {
+      outline: 3px solid #fff;
+      outline-offset: 3px;
+    }
+
+    .cta-arrow { font-size: 17px; }
+
+    .cta-note,
+    .countdown {
+      color: var(--muted);
+      font-size: 11px;
+      line-height: 1.5;
+      text-align: center;
+    }
+
+    .cta-note { margin: 9px 0 0; }
+    .countdown { margin: 6px 0 0; }
+    .countdown strong { color: var(--teal); font-size: 13px; }
+
+    .risk {
+      margin: 17px 0 0;
+      padding-top: 13px;
+      border-top: 1px solid var(--line);
+      color: #b5c0c6;
+      font-size: 10.5px;
+      line-height: 1.6;
+      text-align: center;
+    }
+
+    .risk strong { color: var(--teal); }
+
+    .legal { margin-top: 12px; border-top: 1px solid var(--line); }
+    .legal details { border-bottom: 1px solid var(--line); }
+
+    .legal summary {
+      padding: 10px 2px;
+      color: #dce8eb;
+      cursor: pointer;
+      font-size: 12px;
+      font-weight: 700;
+      list-style-position: inside;
+    }
+
+    .legal p {
+      margin: 0;
+      padding: 0 4px 12px;
+      color: var(--muted);
+      font-size: 11px;
+      line-height: 1.6;
+    }
+
+    .footer {
+      margin: 11px 4px 0;
+      color: #85939b;
+      font-size: 10px;
+      line-height: 1.5;
+      text-align: center;
+    }
+
+    @media (max-height: 700px) {
+      .page { padding-top: 10px; padding-bottom: 10px; }
+      .topline { margin-bottom: 7px; }
+      .card { padding: 19px; }
+      .brand { margin-bottom: 13px; }
+      .logo { width: 61px; height: 61px; flex-basis: 61px; }
+      .intro { margin-bottom: 11px; }
+      .topics { gap: 5px; margin-bottom: 13px; }
+      .topics li { min-height: 36px; padding: 6px 8px; }
+      .risk { margin-top: 10px; padding-top: 9px; }
+      .legal { margin-top: 7px; }
+      .legal summary { padding: 7px 2px; }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="page">
+    <div class="wrap">
+      <p class="topline">Market Learning • Telugu + English</p>
+
+      <section class="card" aria-labelledby="page-title">
+        <header class="brand">
+          <div class="logo" aria-label="Munaf Trader logo">
+            <img
+              src="https://github.com/manishbhai8329-hue/munafimage/releases/download/ll/munaf.jpg"
+              alt="Munaf Trader"
+              onerror="this.remove();this.parentElement.classList.add('fallback')"
+            >
+          </div>
+
+          <div>
+            <p class="eyebrow">Stock Market Education</p>
+            <h1 id="page-title">Munaf Trader</h1>
+          </div>
+        </header>
+
+        <p class="intro">
+          <strong>మార్కెట్ విషయాలను సులభంగా నేర్చుకోండి.</strong><br>
+          Learn stock market basics and financial awareness through educational content in Telugu and English.
+        </p>
+
+        <p class="section-title">నేర్చుకునే అంశాలు • Learning topics</p>
+        <ul class="topics">
+          <li><span class="topic-mark" aria-hidden="true">01</span>Stock market basics • మార్కెట్ ప్రాథమికాలు</li>
+          <li><span class="topic-mark" aria-hidden="true">02</span>Chart reading concepts • చార్ట్ అవగాహన</li>
+          <li><span class="topic-mark" aria-hidden="true">03</span>Risk awareness • రిస్క్‌పై అవగాహన</li>
+        </ul>
+
+        <a
+          class="cta"
+          id="joinButton"
+          href="https://t.me/+bN6n01h1XB80MTY1"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Join the free Munaf Trader Telegram channel"
+        >
+          JOIN FREE TELEGRAM CHANNEL • ఉచితంగా చేరండి
+          <span class="cta-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <p class="cta-note">Tap చేస్తే Telegram channel తెరుచుకుంటుంది. Joining is your choice.</p>
+        <p class="countdown" id="countdown" aria-live="polite">
+          Telegram కి ఆటోమేటిక్‌గా వెళ్లడానికి <strong>5</strong> సెకన్లు
+        </p>
+
+        <p class="risk">
+          <strong>Risk disclaimer:</strong> Content is for education and awareness only. It is not investment advice or a recommendation. Stock market activity involves risk, including possible loss of capital.
+        </p>
+
+        <div class="legal" aria-label="Legal information">
+          <details>
+            <summary>Privacy Policy • గోప్యతా విధానం</summary>
+            <p>
+              This page does not ask you to submit personal details. Meta Pixel may process browser or interaction data, such as page views and CTA clicks, under Meta’s terms and privacy practices. If you open Telegram, Telegram’s own privacy policy and terms apply.
+            </p>
+          </details>
+
+          <details>
+            <summary>Terms of Use • వినియోగ నిబంధనలు</summary>
+            <p>
+              Munaf Trader content is for general learning and financial awareness. It is not personalized financial, investment, tax, or legal advice. You are responsible for your own decisions. No outcome or return is guaranteed.
+            </p>
+          </details>
+
+          <details>
+            <summary>Disclaimer • నిరాకరణ</summary>
+            <p>
+              Educational examples are not a recommendation to buy or sell any security. Past performance does not predict future results. Please understand the risks and consult a qualified professional if needed before making financial decisions.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <p class="footer">Educational content only • No guaranteed outcomes</p>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      const telegramUrl = "https://t.me/+bN6n01h1XB80MTY1";
+      const countdownElement = document.getElementById("countdown");
+      const joinButton = document.getElementById("joinButton");
+      let secondsLeft = 5;
+
+      // Timer continues after CTA click. No event fires on auto redirect.
+      const timer = window.setInterval(function () {
+        secondsLeft -= 1;
+
+        if (secondsLeft > 0) {
+          countdownElement.innerHTML =
+            "Telegram కి ఆటోమేటిక్‌గా వెళ్లడానికి <strong>" +
+            secondsLeft +
+            "</strong> సెకన్లు";
+          return;
+        }
+
+        window.clearInterval(timer);
+        countdownElement.textContent = "Telegram తెరుచుకుంటోంది…";
+        window.location.replace(telegramUrl);
+      }, 1000);
+
+      // Subscribe event fires only when the CTA is clicked.
+      joinButton.addEventListener("click", function () {
+        if (typeof window.fbq === "function") {
+          window.fbq("track", "Subscribe");
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
